@@ -1,0 +1,78 @@
+.filter-container {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  max-width: 500px;
+  margin: auto;
+}
+
+.filter-group {
+  margin-bottom: 25px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.date-inputs input {
+  padding: 8px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.range-slider {
+  display: flex;
+  align-items: center;
+}
+
+.range-slider input[type=range] {
+  flex: 1;
+  margin: 0 10px;
+}
+
+.range-values {
+  width: 80px;
+}
+
+.checkbox-group label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.checkbox-group input {
+  margin-right: 8px;
+}
+
+.filter-btn {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.filter-btn:hover {
+  background: #0056b3;
+}
+
+.number-inputs {
+  display: flex;
+  align-items: center;
+}
+
+.number-inputs input {
+  width: 48%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.number-inputs span {
+  margin: 0 10px;
+}

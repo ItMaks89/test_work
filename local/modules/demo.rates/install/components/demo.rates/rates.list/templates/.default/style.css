@@ -1,0 +1,37 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 20px 0;
+  font-family: Arial, sans-serif;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+tr:hover {
+  background-color: #e9f7ef;
+}
+
+td.price {
+  text-align: right;
+}
+
+td.status.in-stock {
+  color: green;
+}
+
+td.status.out-of-stock {
+  color: red;
+}
